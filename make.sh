@@ -7,6 +7,7 @@ case $1 in
         ;;
     src | src/ )
         mkdir -p _dist
+        source venv/bin/activate
         python3 src/main.py
         ;;
     demo )
